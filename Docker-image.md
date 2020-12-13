@@ -12,7 +12,7 @@ docker pull mohemohe/mastodon
 
 ### latest
 
-`staging`タグで**ある程度**の動作確認が取れたものが`latest`として格上げされます
+`staging`タグで**ある程度**の動作確認が取れたものが`latest`として格上げされます  
 https://mstdn.plusminus.io で動作しているものと同じです
 
 ### stable
@@ -21,5 +21,5 @@ https://mstdn.plusminus.io で動作しているものと同じです
 
 ### staging
 
-本家`edge`イメージをベースにして、このリポジトリの改造を反映させたものです
+本家`edge`イメージをベースにして、このリポジトリの改造を反映させたものです  
 https://stg.mstdn.plusminus.io で動作しているものと同じです
