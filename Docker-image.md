@@ -1,3 +1,5 @@
+へいさばのDocker imageは他鯖でも自由に使えるけれども、本家以上に保証がないから自力でなんとかできる自信がある人だけにしておいたほうがええで
+
 ## 場所
 
 https://hub.docker.com/r/mohemohe/mastodon
