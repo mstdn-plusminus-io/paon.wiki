@@ -1,0 +1,1 @@
+Copyleft, [@mohemohe](https://github.com/mohemohe).
